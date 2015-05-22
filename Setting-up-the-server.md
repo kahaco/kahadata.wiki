@@ -10,4 +10,5 @@ nishan@ImaginedBox ~ $ uwsgi --socket 127.0.0.1:9090 --wsgi-file uwsgi.py --chdi
 - uwsgi.py file is not in the git repo since it contains config variables.
 - These variables should be passed via nginx config, or pulled in via the app's config instead.
 - [Still need to make restarts graceful](http://uwsgi-docs.readthedocs.org/en/latest/articles/TheArtOfGracefulReloading.html)
+- Set uwsgi config via ini file
 - And then dockerize everything
