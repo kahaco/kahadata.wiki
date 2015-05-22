@@ -12,3 +12,4 @@ nishan@ImaginedBox ~ $ uwsgi --socket 127.0.0.1:9090 --wsgi-file uwsgi.py --chdi
 - [Still need to make restarts graceful](http://uwsgi-docs.readthedocs.org/en/latest/articles/TheArtOfGracefulReloading.html)
 - Set uwsgi config via ini file
 - And then dockerize everything
+- Look into implementing [graceful restart](http://tghw.com/blog/multiple-django-and-flask-sites-with-nginx-and-uwsgi-emperor).
